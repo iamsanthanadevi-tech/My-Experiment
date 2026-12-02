@@ -20,7 +20,10 @@ Serving the HTML pages.
 ## Step 5:
 Testing the webserver.
 
-# PROGRAM:PROGRAM:
+# PROGRAM
+## PYTHON PROGRAM
+
+```python
 from http.server import HTTPServer, SimpleHTTPRequestHandler
 
 HOST = "127.0.0.1"
@@ -36,272 +39,138 @@ try:
 except KeyboardInterrupt:
     print("Server stopped.")
     server.server_close()
-HTML PROGRAM:
+```
+## HTML PROGRAM
+
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TCP/IP Protocol Suite</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>TCP/IP PROTOCOL SUITE</h1>
-    <p>Understanding the Language of the Internet</p>
-</header>
+    <header>
+        <h1>TCP/IP Protocol Suite</h1>
+        <p>Understanding Network Communication</p>
+    </header>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#protocols">Protocols</a>
-    <a href="#student">Student Details</a>
-</nav>
+    <nav>
+        <a href="#application">Application Layer</a>
+        <a href="#transport">Transport Layer</a>
+        <a href="#internet">Internet Layer</a>
+        <a href="#network">Network Access Layer</a>
+    </nav>
 
-<section id="home" class="hero">
-    <h2>Welcome to the World of Networking</h2>
-    <p>Explore how devices communicate across the Internet.</p>
-</section>
+    <main>
+        <section id="application">
+            <h2>1. Application Layer</h2>
+            <p>Provides network services to user applications.</p>
+            <p>Protocols: HTTP, FTP, SMTP, DNS</p>
+        </section>
 
-<section id="about" class="about">
-    <h2>What is TCP/IP?</h2>
-    <p>
-        TCP/IP stands for Transmission Control Protocol and
-        Internet Protocol. It is a set of communication
-        protocols used to connect devices and transfer data.
-    </p>
-</section>
+        <section id="transport">
+            <h2>2. Transport Layer</h2>
+            <p>Provides end-to-end communication between devices.</p>
+            <p>Protocols: TCP and UDP</p>
+        </section>
 
-<section id="protocols">
-    <h2 class="section-title">TCP/IP Protocols</h2>
-    <div class="protocol-container">
+        <section id="internet">
+            <h2>3. Internet Layer</h2>
+            <p>Handles logical addressing and routing of data packets.</p>
+            <p>Protocols: IP, ICMP, ARP</p>
+        </section>
 
-        <div class="protocol-card">
-            <h3>TCP</h3>
-            <p>Ensures reliable delivery of data.</p>
-        </div>
+        <section id="network">
+            <h2>4. Network Access Layer</h2>
+            <p>Handles physical transmission of data through the network.</p>
+            <p>Technologies: Ethernet and Wi-Fi</p>
+        </section>
+    </main>
 
-        <div class="protocol-card">
-            <h3>IP</h3>
-            <p>Handles addressing and routing.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>HTTP</h3>
-            <p>Transfers web pages.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>HTTPS</h3>
-            <p>Provides secure web communication.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>FTP</h3>
-            <p>Transfers files between computers.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>DNS</h3>
-            <p>Converts domain names into IP addresses.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>DHCP</h3>
-            <p>Assigns IP addresses automatically.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>SMTP</h3>
-            <p>Used for sending emails.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>POP3</h3>
-            <p>Retrieves emails from a server.</p>
-        </div>
-
-        <div class="protocol-card">
-            <h3>IMAP</h3>
-            <p>Manages emails on a server.</p>
-        </div>
-
-    </div>
-</section>
-
-<section id="student" class="student">
-    <h2>Student Details</h2>
-    <p><strong>Name:</strong> Santhanadevi S</p>
-    <p><strong>Register Number:</strong> 26018176</p>
-    <p><strong>Department:</strong> Computer Science and Engineering</p>
-</section>
-
-<footer>
-    <p>TCP/IP Protocol Suite | Simple Webserver Experiment</p>
-    <p>Designed by Santhanadevi S</p>
-</footer>
+    <footer>
+        <p>TCP/IP Protocol Suite - Simple Web Server Experiment</p>
+    </footer>
 
 </body>
 </html>
-CSS PROGRAM:
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+```
+## CSS PROGRAM
 
+```css
 body {
     font-family: Arial, sans-serif;
-    background: #eef2ff;
-    color: #202b45;
-    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8;
+    color: #333;
 }
 
 header {
-    background: linear-gradient(135deg, #101b46, #344c9c, #6878d5);
+    background-color: #003366;
     color: white;
     text-align: center;
-    padding: 55px 20px;
+    padding: 25px;
 }
 
 header h1 {
-    font-size: 38px;
-    letter-spacing: 2px;
     margin-bottom: 10px;
 }
 
-header p {
-    font-size: 17px;
-    color: #dce5ff;
-}
-
 nav {
-    background: #172554;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 35px;
-    padding: 17px;
+    background-color: #00509e;
+    text-align: center;
+    padding: 15px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+    margin: 15px;
     font-weight: bold;
-    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #93c5fd;
+    color: yellow;
 }
 
-.hero {
-    text-align: center;
-    padding: 65px 20px;
-    background: linear-gradient(120deg, #dbeafe, #ede9fe);
-}
-
-.hero h2 {
-    font-size: 30px;
-    color: #1e3a8a;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    font-size: 17px;
-    max-width: 700px;
-    margin: auto;
-}
-
-.about {
-    background: white;
-    margin: 35px auto;
-    padding: 35px;
+main {
     width: 85%;
-    border-radius: 15px;
-    box-shadow: 0 5px 18px rgba(30, 58, 138, 0.10);
-    text-align: center;
+    margin: 25px auto;
 }
 
-.about h2 {
-    color: #344c9c;
-    margin-bottom: 15px;
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #00509e;
+    border-radius: 8px;
 }
 
-.section-title {
-    text-align: center;
-    color: #1e3a8a;
-    font-size: 29px;
-    margin: 45px 0 25px;
-}
-
-.protocol-container {
-    width: 88%;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 22px;
-    padding-bottom: 40px;
-}
-
-.protocol-card {
-    background: white;
-    padding: 27px 22px;
-    border-radius: 14px;
-    border-top: 5px solid #536dce;
-    box-shadow: 0 5px 15px rgba(30, 58, 138, 0.10);
-    transition: transform 0.3s, box-shadow 0.3s;
-    text-align: center;
-}
-
-.protocol-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 10px 22px rgba(30, 58, 138, 0.18);
-}
-
-.protocol-card h3 {
-    color: #344c9c;
-    font-size: 23px;
-    margin-bottom: 10px;
-}
-
-.student {
-    background: linear-gradient(135deg, #1e3a8a, #536dce);
-    color: white;
-    width: 85%;
-    margin: 20px auto 45px;
-    padding: 35px;
-    border-radius: 15px;
-    text-align: center;
-}
-
-.student h2 {
-    margin-bottom: 15px;
+section h2 {
+    color: #003366;
 }
 
 footer {
-    background: #101b46;
+    background-color: #003366;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 15px;
 }
+```
 
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 27px;
-    }
+# OUTPUT
 
-    nav {
-        gap: 18px;
-    }
+## Webpage Output
 
-    .about, .student {
-        width: 92%;
-    }
-}
+![TCP/IP Protocol Suite](TCP%20AND%20IP.png)
 
-# OUTPUT:![TCP AND IP](<TCP AND IP.png>)
-# RESULT:
+## Terminal Output
+
+![Terminal Output](<img width="1912" height="1012" alt="terminal_output png" src="https://github.com/user-attachments/assets/3b7af6d6-8f9f-4b8b-a230-ee31126abab2" />
+
+
+# RESULT
+
 Thus, the simple web server was successfully developed and executed in localhost (127.0.0.1:8000) to serve HTML pages and display the TCP/IP Protocol Suite protocols.
